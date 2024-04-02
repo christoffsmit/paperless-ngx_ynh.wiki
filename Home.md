@@ -5,20 +5,19 @@
 
 Add below just before **Download, check and unpack source**
 
-`#=================================================`
-`# Install RUST`
-`#=================================================`
-`ynh_script_progression --message="Installing RUST..." --weight=1`
+`#=================================================
+# Install RUST
+#=================================================
+ynh_script_progression --message="Installing RUST..." --weight=1
+# Set HOME variable
+export HOME=/root
 
-`# Set HOME variable`
-`export HOME=/root`
+# Install Rust
+curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y
 
-`# Install Rust`
-`curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y`
-
-`# Add Rust to PATH and reload PATH`
-`echo 'export PATH="$HOME/.cargo/bin:$PATH"' >> $HOME/.bashrc`
-`source $HOME/.bashrc`
+# Add Rust to PATH and reload PATH
+echo 'export PATH="$HOME/.cargo/bin:$PATH"' >> $HOME/.bashrc
+source $HOME/.bashrc`
 
 
 Added below code after Python environment created and pip, setuptools and wheel installed. Will install the two tricky libraries first
