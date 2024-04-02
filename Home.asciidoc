@@ -23,5 +23,5 @@ source $HOME/.bashrc
 
 Added below code after Python environment created and pip, setuptools and wheel installed. Will install the two tricky libraries first
 
-`ynh_exec_as $app $install_dir/venv/bin/pip3 install cryptography==42.0.4 scikit-learn==1.4.0`
+ynh_exec_as $app $install_dir/venv/bin/pip3 install cryptography==42.0.4 scikit-learn==1.4.0
 
